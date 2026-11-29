@@ -19,6 +19,9 @@ Aquí reúno los proyectos, análisis e investigaciones que he desarrollado a lo
 | 🔜 SEMMA | Estimación de sintomas depresivos en adultos mayores | ✅ Completo |
 | 🔜 CRISP-DM | Estimación de sintomas depresivos en adultos mayores | ✅ Completo |
 | 🔜 KDD | Estimación de sintomas depresivos en estudiantes | ✅ Completo |
+| 🔜 PLAN DE PROYECTO | Estimación de sintomas depresivos en adultos mayores | ✅ Completo |
+| 🔜 CARTEL CIENTIFICO | Estimación de sintomas depresivos en adultos mayores | ✅ Completo |
+
 
 
 
